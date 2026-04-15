@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayIndia Admin - City Wise Approvals to be Done</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .user-profile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            padding: 8px;
+            margin: -8px;
+            border-radius: 8px;
+            transition: background-color 0.2s ease;
+        }
+        .user-profile-link:hover {
+            background-color: #F5F5F5;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-logo">PlayIndia Admin</h1>
+                <p class="sidebar-subtitle">Financial Management</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="2" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="payments.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2C7.79 2 6 3.79 6 6C6 8.21 7.79 10 10 10C12.21 10 14 8.21 14 6C14 3.79 12.21 2 10 2ZM10 18C10 18 4 18 4 16C4 13.33 6.67 12 10 12C13.33 12 16 13.33 16 16C16 18 10 18 10 18Z" fill="currentColor"/>
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 5V11M7 8H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Payments</span>
+                </a>
+
+                <a href="settlements.html" class="nav-item active">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 2H14C15.1 2 16 2.9 16 4V16C16 17.1 15.1 18 14 18H6C4.9 18 4 17.1 4 16V4C4 2.9 4.9 2 6 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <line x1="6" y1="6" x2="14" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="10" x2="14" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span>Settlements</span>
+                </a>
+
+                <a href="#configuration" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 2V4M10 16V18M18 10H16M4 10H2M15.5 4.5L14.1 5.9M5.9 14.1L4.5 15.5M15.5 15.5L14.1 14.1M5.9 5.9L4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Configuration</span>
+                </a>
+
+                <a href="#admin" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="7" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="14" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M2 17C2 14 4 12 7 12C10 12 12 14 12 17M14 12C17 12 19 14 19 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Admin Management</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="super_admin_profile.html" class="user-profile-link">
+                    <div class="user-avatar">A</div>
+                    <div class="user-info">
+                        <div class="user-name">Admin User</div>
+                        <div class="user-role">Super Admin</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <button class="close-button" onclick="window.location.href='index.html'">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <h2 class="page-title">City Wise Approvals to be Done</h2>
+                <div class="date-display">Sunday, February 16, 2026</div>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="back-link">
+                    <a href="settlement-approval.html">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Back to Approvals to be Done
+                    </a>
+                </div>
+
+                <div class="city-header">
+                    <h3 class="city-title">Select City</h3>
+                    <p class="city-subtitle">Choose a city to view pending settlement approvals</p>
+                </div>
+
+                <div class="city-grid">
+                    <button class="city-card" onclick="handleCityClick('Mumbai')">
+                        <div class="city-card-header">
+                            <div>
+                                <h4 class="city-name">Mumbai</h4>
+                                <p class="city-operators">8 Operators</p>
+                            </div>
+                            <div class="city-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="12" y="8" width="24" height="32" rx="2" stroke="#666" stroke-width="2" fill="none"/>
+                                    <rect x="16" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="16" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="20" y="32" width="8" height="8" fill="#666"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="city-stats">
+                            <div class="city-stat">
+                                <div class="city-stat-label">Approvals to be Done</div>
+                                <div class="city-stat-value" style="color: #F59E0B;">4</div>
+                            </div>
+                            <div class="city-stat">
+                                <div class="city-stat-label">Amount Left to Approve</div>
+                                <div class="city-stat-value" style="color: #EF4444;">₹1,44,320</div>
+                            </div>
+                            <div class="city-bookings">Total Settlement Value: ₹2,45,000</div>
+                        </div>
+                    </button>
+
+                    <button class="city-card" onclick="handleCityClick('Delhi')">
+                        <div class="city-card-header">
+                            <div>
+                                <h4 class="city-name">Delhi</h4>
+                                <p class="city-operators">6 Operators</p>
+                            </div>
+                            <div class="city-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="12" y="8" width="24" height="32" rx="2" stroke="#666" stroke-width="2" fill="none"/>
+                                    <rect x="16" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="16" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="20" y="32" width="8" height="8" fill="#666"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="city-stats">
+                            <div class="city-stat">
+                                <div class="city-stat-label">Approvals to be Done</div>
+                                <div class="city-stat-value" style="color: #F59E0B;">3</div>
+                            </div>
+                            <div class="city-stat">
+                                <div class="city-stat-label">Amount Left to Approve</div>
+                                <div class="city-stat-value" style="color: #EF4444;">₹96,480</div>
+                            </div>
+                            <div class="city-bookings">Total Settlement Value: ₹1,98,000</div>
+                        </div>
+                    </button>
+
+                    <button class="city-card" onclick="handleCityClick('Bangalore')">
+                        <div class="city-card-header">
+                            <div>
+                                <h4 class="city-name">Bangalore</h4>
+                                <p class="city-operators">7 Operators</p>
+                            </div>
+                            <div class="city-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="12" y="8" width="24" height="32" rx="2" stroke="#666" stroke-width="2" fill="none"/>
+                                    <rect x="16" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="16" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="20" y="32" width="8" height="8" fill="#666"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="city-stats">
+                            <div class="city-stat">
+                                <div class="city-stat-label">Approvals to be Done</div>
+                                <div class="city-stat-value" style="color: #F59E0B;">2</div>
+                            </div>
+                            <div class="city-stat">
+                                <div class="city-stat-label">Amount Left to Approve</div>
+                                <div class="city-stat-value" style="color: #EF4444;">₹69,660</div>
+                            </div>
+                            <div class="city-bookings">Total Settlement Value: ₹2,23,000</div>
+                        </div>
+                    </button>
+
+                    <button class="city-card" onclick="handleCityClick('Pune')">
+                        <div class="city-card-header">
+                            <div>
+                                <h4 class="city-name">Pune</h4>
+                                <p class="city-operators">3 Operators</p>
+                            </div>
+                            <div class="city-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="12" y="8" width="24" height="32" rx="2" stroke="#666" stroke-width="2" fill="none"/>
+                                    <rect x="16" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="16" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="20" y="32" width="8" height="8" fill="#666"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="city-stats">
+                            <div class="city-stat">
+                                <div class="city-stat-label">Approvals to be Done</div>
+                                <div class="city-stat-value" style="color: #F59E0B;">1</div>
+                            </div>
+                            <div class="city-stat">
+                                <div class="city-stat-label">Amount Left to Approve</div>
+                                <div class="city-stat-value" style="color: #EF4444;">₹20,160</div>
+                            </div>
+                            <div class="city-bookings">Total Settlement Value: ₹1,34,000</div>
+                        </div>
+                    </button>
+
+                    <button class="city-card" onclick="handleCityClick('Hyderabad')">
+                        <div class="city-card-header">
+                            <div>
+                                <h4 class="city-name">Hyderabad</h4>
+                                <p class="city-operators">4 Operators</p>
+                            </div>
+                            <div class="city-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="12" y="8" width="24" height="32" rx="2" stroke="#666" stroke-width="2" fill="none"/>
+                                    <rect x="16" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="14" width="6" height="6" fill="#666"/>
+                                    <rect x="16" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="26" y="22" width="6" height="6" fill="#666"/>
+                                    <rect x="20" y="32" width="8" height="8" fill="#666"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="city-stats">
+                            <div class="city-stat">
+                                <div class="city-stat-label">Approvals to be Done</div>
+                                <div class="city-stat-value" style="color: #F59E0B;">0</div>
+                            </div>
+                            <div class="city-stat">
+                                <div class="city-stat-label">Amount Left to Approve</div>
+                                <div class="city-stat-value" style="color: #10B981;">₹0</div>
+                            </div>
+                            <div class="city-bookings">Total Settlement Value: ₹1,02,000</div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="help-button">
+                <span>?</span>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Navigation items click handlers
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                if (!this.href.includes('.html')) {
+                    e.preventDefault();
+                }
+                document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Handle city card clicks
+        function handleCityClick(cityName) {
+            // Navigate to city-specific approvals to be done page
+            window.location.href = `settlement_specityapproval.html?city=${cityName}`;
+        }
+    </script>
+</body>
+</html>

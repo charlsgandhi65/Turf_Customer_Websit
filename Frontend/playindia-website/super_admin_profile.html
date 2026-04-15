@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayIndia Admin - Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .profile-page {
+            padding: 40px;
+            max-width: 900px;
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FF6B00, #FF8533);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+            font-weight: 700;
+        }
+
+        .profile-name-section {
+            flex: 1;
+        }
+
+        .profile-name {
+            font-size: 28px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .profile-email {
+            font-size: 16px;
+            color: #999;
+            margin-bottom: 8px;
+        }
+
+        .profile-role-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 107, 0, 0.15);
+            color: #FF6B00;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .profile-role-badge svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .info-section {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 24px;
+            border: 1px solid #333;
+        }
+
+        .info-section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-section-title svg {
+            color: #FF6B00;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .info-label {
+            font-size: 13px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-value {
+            font-size: 16px;
+            color: #fff;
+            font-weight: 500;
+        }
+
+        .permissions-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .permission-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(16, 185, 129, 0.1);
+            color: #10B981;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        .permission-badge svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .logout-section {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 40px;
+        }
+
+        .logout-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            border-radius: 8px;
+            color: #ef4444;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .logout-btn:hover {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: #ef4444;
+        }
+
+        .logout-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .user-profile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            padding: 8px;
+            margin: -8px;
+            border-radius: 8px;
+            transition: background-color 0.2s ease;
+        }
+
+        .user-profile-link:hover {
+            background-color: #F5F5F5;
+        }
+
+        @media (max-width: 768px) {
+            .profile-page {
+                padding: 20px;
+            }
+
+            .profile-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .permissions-grid {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-logo">PlayIndia Admin</h1>
+                <p class="sidebar-subtitle">Financial Management</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="2" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="payments.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2C7.79 2 6 3.79 6 6C6 8.21 7.79 10 10 10C12.21 10 14 8.21 14 6C14 3.79 12.21 2 10 2ZM10 18C10 18 4 18 4 16C4 13.33 6.67 12 10 12C13.33 12 16 13.33 16 16C16 18 10 18 10 18Z" fill="currentColor"/>
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 5V11M7 8H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Payments</span>
+                </a>
+
+                <a href="settlements.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 2H14C15.1 2 16 2.9 16 4V16C16 17.1 15.1 18 14 18H6C4.9 18 4 17.1 4 16V4C4 2.9 4.9 2 6 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <line x1="6" y1="6" x2="14" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="10" x2="14" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span>Settlements</span>
+                </a>
+
+                <a href="#configuration" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 2V4M10 16V18M18 10H16M4 10H2M15.5 4.5L14.1 5.9M5.9 14.1L4.5 15.5M15.5 15.5L14.1 14.1M5.9 5.9L4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Configuration</span>
+                </a>
+
+                <a href="admin-management.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="7" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="14" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M2 17C2 14 4 12 7 12C10 12 12 14 12 17M14 12C17 12 19 14 19 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Admin Management</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="super_admin_profile.html" class="user-profile-link">
+                    <div class="user-avatar" id="sidebarAvatar">A</div>
+                    <div class="user-info">
+                        <div class="user-name" id="sidebarName">Admin User</div>
+                        <div class="user-role">Super Admin</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <button class="close-button" onclick="window.history.back()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 12H5M12 19L5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <h2 class="page-title">Admin Profile</h2>
+                <div class="date-display" id="currentDate">Saturday, January 31, 2026</div>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="profile-page">
+                    <!-- Profile Header -->
+                    <div class="profile-header">
+                        <div class="profile-avatar" id="profileAvatar">R</div>
+                        <div class="profile-name-section">
+                            <div class="profile-name" id="profileName">Rajesh Kumar</div>
+                            <div class="profile-email" id="profileEmail">rajesh.kumar@playindia.com</div>
+                            <div class="profile-role-badge">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor"/>
+                                </svg>
+                                <span>Super Admin</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Account Information -->
+                    <div class="info-section">
+                        <div class="info-section-title">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Account Information
+                        </div>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <div class="info-label">Role</div>
+                                <div class="info-value" id="infoRole">Super Admin</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Email</div>
+                                <div class="info-value" id="infoEmail">rajesh.kumar@playindia.com</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Joined</div>
+                                <div class="info-value" id="infoJoined">January 15, 2024</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">Last Login</div>
+                                <div class="info-value" id="infoLastLogin">Today at 9:30 AM</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Permissions -->
+                    <div class="info-section">
+                        <div class="info-section-title">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 22S5 18 5 12V5L12 2L19 5V12C19 18 12 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Permissions
+                        </div>
+                        <div class="permissions-grid">
+                            <div class="permission-badge">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Full Access
+                            </div>
+                            <div class="permission-badge">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Financial Management
+                            </div>
+                            <div class="permission-badge">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Settlement Approval
+                            </div>
+                            <div class="permission-badge">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Refund Processing
+                            </div>
+                            <div class="permission-badge">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                View Reports
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Logout Button -->
+                    <div class="logout-section">
+                        <button class="logout-btn" onclick="handleLogout()">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <polyline points="16,17 21,12 16,7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <line x1="21" y1="12" x2="9" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Logout
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Check if user is logged in
+        document.addEventListener('DOMContentLoaded', function() {
+            let adminData = sessionStorage.getItem('adminData');
+            const isLoggedIn = sessionStorage.getItem('isLoggedIn');
+            const adminUsername = sessionStorage.getItem('adminUsername');
+            
+            // Check for old login format as fallback
+            if (!adminData && isLoggedIn === 'true' && adminUsername) {
+                // Create adminData from old format
+                adminData = JSON.stringify({
+                    admin_username: adminUsername,
+                    email: '',
+                    user_type: 'ADMIN',
+                    role_id: 0
+                });
+            }
+            
+            if (!adminData) {
+                window.location.href = 'super_admin_login.html';
+                return;
+            }
+
+            const admin = JSON.parse(adminData);
+            
+            // Update profile page with admin data
+            const firstName = admin.admin_username || (admin.email ? admin.email.split('@')[0] : 'Admin');
+            const initial = firstName.charAt(0).toUpperCase();
+            
+            // Update avatar and name
+            document.getElementById('profileAvatar').textContent = initial;
+            document.getElementById('profileName').textContent = firstName;
+            document.getElementById('profileEmail').textContent = admin.email || 'Not available';
+            document.getElementById('sidebarAvatar').textContent = initial;
+            document.getElementById('sidebarName').textContent = firstName;
+            
+            // Update account info
+            document.getElementById('infoEmail').textContent = admin.email || 'Not available';
+            document.getElementById('infoRole').textContent = 'Super Admin';
+            
+            // Format joined date if available
+            if (admin.created_at) {
+                const joinedDate = new Date(admin.created_at);
+                document.getElementById('infoJoined').textContent = joinedDate.toLocaleDateString('en-US', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric'
+                });
+            }
+            
+            // Set last login to current time
+            const now = new Date();
+            const hours = now.getHours();
+            const minutes = now.getMinutes();
+            const ampm = hours >= 12 ? 'PM' : 'AM';
+            const formattedHours = hours % 12 || 12;
+            const formattedMinutes = minutes.toString().padStart(2, '0');
+            document.getElementById('infoLastLogin').textContent = `Today at ${formattedHours}:${formattedMinutes} ${ampm}`;
+            
+            // Update current date
+            const today = new Date();
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('currentDate').textContent = today.toLocaleDateString('en-US', options);
+        });
+
+        // Handle logout
+        function handleLogout() {
+            // Clear all session storage
+            sessionStorage.removeItem('adminData');
+            sessionStorage.removeItem('token');
+            sessionStorage.removeItem('authToken');
+            sessionStorage.removeItem('isLoggedIn');
+            sessionStorage.removeItem('adminUsername');
+            sessionStorage.removeItem('user');
+            
+            // Redirect to login page
+            window.location.href = 'super_admin_login.html';
+        }
+    </script>
+</body>
+</html>

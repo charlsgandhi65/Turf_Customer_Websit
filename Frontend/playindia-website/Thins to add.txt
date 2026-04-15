@@ -1,0 +1,20 @@
+
+
+Settlement Page:
+
+2. On the main dashboard it should have an filter for different payment policies like turf A having platform fee. Turf B having some percentage from the booking amount. Turf C paying monthly/weekly rent for using the application.
+WIth this filter also have an filter for the turfs that settle payments weekly and monthly. On clicking any of this buttion it should display turfs that follow the same. Make the types of payment policies changes in the configuration page as well. 
+
+
+6. Competed this month should be clickable and should diplay all the completed settlements having optoins like year, month, date to filter. Also should have different turfs shown and each turf when clicked should show particular completed settlements for it only.
+
+
+4. Platform Fee Collected should be clickable and when clicked should display all turfs and the general transaction from which we earned the platform fee having the search bar with it. On selecting the turf it should display the total platform fee collected from that particular turf and other details  and the transcations details of it as well. Searchbar related to the transaction everywhere should have turf name, location, pincode, owner name, payment id etc for searching.
+
+
+
+
+
+Beside the export refund list, add a completed refund button which when clicked, should go to an another page called completed refund. Create the same html page and css for it. 
+
+ On clicking the pending approval in status coloumn it should take me to new page named settlement_payment. Create its css as well. It should look like 

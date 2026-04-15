@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayIndia Admin - Turf Revenue Breakdown</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .user-profile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            padding: 8px;
+            margin: -8px;
+            border-radius: 8px;
+            transition: background-color 0.2s ease;
+        }
+        .user-profile-link:hover {
+            background-color: #F5F5F5;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-logo">PlayIndia Admin</h1>
+                <p class="sidebar-subtitle">Financial Management</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="2" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="payments.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2C7.79 2 6 3.79 6 6C6 8.21 7.79 10 10 10C12.21 10 14 8.21 14 6C14 3.79 12.21 2 10 2ZM10 18C10 18 4 18 4 16C4 13.33 6.67 12 10 12C13.33 12 16 13.33 16 16C16 18 10 18 10 18Z" fill="currentColor"/>
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 5V11M7 8H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Payments</span>
+                </a>
+
+                <a href="settlements.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 2H14C15.1 2 16 2.9 16 4V16C16 17.1 15.1 18 14 18H6C4.9 18 4 17.1 4 16V4C4 2.9 4.9 2 6 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <line x1="6" y1="6" x2="14" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="10" x2="14" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span>Settlements</span>
+                </a>
+
+                <a href="#configuration" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 2V4M10 16V18M18 10H16M4 10H2M15.5 4.5L14.1 5.9M5.9 14.1L4.5 15.5M15.5 15.5L14.1 14.1M5.9 5.9L4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Configuration</span>
+                </a>
+
+                <a href="#admin" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="7" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="14" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M2 17C2 14 4 12 7 12C10 12 12 14 12 17M14 12C17 12 19 14 19 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Admin Management</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="super_admin_profile.html" class="user-profile-link">
+                    <div class="user-avatar">A</div>
+                    <div class="user-info">
+                        <div class="user-name">Admin User</div>
+                        <div class="user-role">Super Admin</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <button class="close-button" onclick="window.location.href='index.html'">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <h2 class="page-title">City Revenue</h2>
+                <div class="date-display">Tuesday, February 3, 2026</div>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="back-link">
+                    <a href="javascript:history.back()">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Back to Mumbai Overview
+                    </a>
+                </div>
+
+                <!-- Turf Revenue Header -->
+                <div class="turf-revenue-header">
+                    <div>
+                        <h3 class="turf-revenue-title">Turf Revenue Breakdown</h3>
+                        <p class="turf-revenue-subtitle">Detailed revenue analysis for all turfs in <span id="cityNameDisplay">Mumbai</span></p>
+                    </div>
+                    <div class="time-filter-group">
+                        <button class="time-filter-btn">This Week</button>
+                        <button class="time-filter-btn active">This Month</button>
+                        <button class="time-filter-btn">This Year</button>
+                    </div>
+                </div>
+
+                <!-- Custom Date Range -->
+                <div class="custom-date-range">
+                    <label>Custom Range:</label>
+                    <input type="date" class="date-input" id="startDate">
+                    <span>-</span>
+                    <input type="date" class="date-input" id="endDate">
+                </div>
+
+                <!-- Search Bar -->
+                <div class="turf-search-container">
+                    <input type="text" class="turf-search-input" id="turfSearch" placeholder="Search by turf name, owner name, pincode...">
+                </div>
+
+                <!-- Turf Revenue Table -->
+                <div class="turf-revenue-table-container">
+                    <table class="turf-revenue-table">
+                        <thead>
+                            <tr>
+                                <th>Turf Name</th>
+                                <th>Total Bookings</th>
+                                <th>Total Revenue</th>
+                                <th>Growth</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="turfTableBody">
+                            <tr data-owner="Rajesh Kumar" data-pincode="400058">
+                                <td>
+                                    <div class="turf-name-cell">
+                                        <div class="turf-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                                <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
+                                                <line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
+                                            </svg>
+                                        </div>
+                                        <span>SportZone Arena</span>
+                                    </div>
+                                </td>
+                                <td>89</td>
+                                <td class="revenue-cell">₹24,500</td>
+                                <td><span class="growth-badge positive">+12%</span></td>
+                                <td>
+                                    <button class="action-arrow">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr data-owner="Priya Sharma" data-pincode="560001">
+                                <td>
+                                    <div class="turf-name-cell">
+                                        <div class="turf-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                                <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
+                                                <line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
+                                            </svg>
+                                        </div>
+                                        <span>Green Turf Club</span>
+                                    </div>
+                                </td>
+                                <td>67</td>
+                                <td class="revenue-cell">₹18,200</td>
+                                <td><span class="growth-badge positive">+8%</span></td>
+                                <td>
+                                    <button class="action-arrow">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr data-owner="Amit Singh" data-pincode="110001">
+                                <td>
+                                    <div class="turf-name-cell">
+                                        <div class="turf-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                                <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
+                                                <line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
+                                            </svg>
+                                        </div>
+                                        <span>Victory Sports</span>
+                                    </div>
+                                </td>
+                                <td>54</td>
+                                <td class="revenue-cell">₹15,800</td>
+                                <td><span class="growth-badge positive">+15%</span></td>
+                                <td>
+                                    <button class="action-arrow">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr data-owner="Neha Patel" data-pincode="411001">
+                                <td>
+                                    <div class="turf-name-cell">
+                                        <div class="turf-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                                <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
+                                                <line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
+                                            </svg>
+                                        </div>
+                                        <span>Prime Play Ground</span>
+                                    </div>
+                                </td>
+                                <td>35</td>
+                                <td class="revenue-cell">₹9,800</td>
+                                <td><span class="growth-badge negative">-2%</span></td>
+                                <td>
+                                    <button class="action-arrow">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr data-owner="Suresh Iyer" data-pincode="600001">
+                                <td>
+                                    <div class="turf-name-cell">
+                                        <div class="turf-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                                <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
+                                                <line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
+                                            </svg>
+                                        </div>
+                                        <span>City Sports Complex</span>
+                                    </div>
+                                </td>
+                                <td>45</td>
+                                <td class="revenue-cell">₹12,500</td>
+                                <td><span class="growth-badge positive">+5%</span></td>
+                                <td>
+                                    <button class="action-arrow">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr data-owner="Arjun Mehta" data-pincode="400050">
+                                <td>
+                                    <div class="turf-name-cell">
+                                        <div class="turf-icon">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                                <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
+                                                <line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
+                                            </svg>
+                                        </div>
+                                        <span>Urban Kickers</span>
+                                    </div>
+                                </td>
+                                <td>30</td>
+                                <td class="revenue-cell">₹8,900</td>
+                                <td><span class="growth-badge positive">+1%</span></td>
+                                <td>
+                                    <button class="action-arrow">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination Footer -->
+                <div class="turf-table-footer">
+                    <div class="footer-info">Showing revenue for this month</div>
+                    <div class="pagination-controls">
+                        <button class="pagination-btn" id="prevBtn">Previous</button>
+                        <button class="pagination-btn" id="nextBtn">Next</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="help-button">
+                <span>?</span>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Get city name from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const cityName = urlParams.get('city') || 'Mumbai';
+        document.getElementById('cityNameDisplay').textContent = cityName;
+
+        // Sample data for different time periods
+        const turfData = {
+            week: [
+                { name: 'SportZone Arena', owner: 'Rajesh Kumar', pincode: '400058', bookings: 23, revenue: 6200, growth: 15 },
+                { name: 'Green Turf Club', owner: 'Priya Sharma', pincode: '560001', bookings: 18, revenue: 4800, growth: 10 },
+                { name: 'Victory Sports', owner: 'Amit Singh', pincode: '110001', bookings: 15, revenue: 4200, growth: 18 }
+            ],
+            month: [
+                { name: 'SportZone Arena', owner: 'Rajesh Kumar', pincode: '400058', bookings: 89, revenue: 24500, growth: 12 },
+                { name: 'Green Turf Club', owner: 'Priya Sharma', pincode: '560001', bookings: 67, revenue: 18200, growth: 8 },
+                { name: 'Victory Sports', owner: 'Amit Singh', pincode: '110001', bookings: 54, revenue: 15800, growth: 15 },
+                { name: 'Prime Play Ground', owner: 'Neha Patel', pincode: '411001', bookings: 35, revenue: 9800, growth: -2 },
+                { name: 'City Sports Complex', owner: 'Suresh Iyer', pincode: '600001', bookings: 45, revenue: 12500, growth: 5 },
+                { name: 'Urban Kickers', owner: 'Arjun Mehta', pincode: '400050', bookings: 30, revenue: 8900, growth: 1 }
+            ],
+            year: [
+                { name: 'SportZone Arena', owner: 'Rajesh Kumar', pincode: '400058', bookings: 1245, revenue: 285000, growth: 22 },
+                { name: 'Green Turf Club', owner: 'Priya Sharma', pincode: '560001', bookings: 987, revenue: 218000, growth: 18 },
+                { name: 'Victory Sports', owner: 'Amit Singh', pincode: '110001', bookings: 1456, revenue: 324000, growth: 25 },
+                { name: 'Prime Play Ground', owner: 'Neha Patel', pincode: '411001', bookings: 654, revenue: 145000, growth: 5 },
+                { name: 'City Sports Complex', owner: 'Suresh Iyer', pincode: '600001', bookings: 823, revenue: 189000, growth: 12 },
+                { name: 'Urban Kickers', owner: 'Arjun Mehta', pincode: '400050', bookings: 756, revenue: 168000, growth: 8 },
+                { name: 'Champions Arena', owner: 'Vikram Reddy', pincode: '500001', bookings: 892, revenue: 198000, growth: 15 },
+                { name: 'Elite Sports Hub', owner: 'Ananya Kapoor', pincode: '400049', bookings: 567, revenue: 134000, growth: 3 }
+            ]
+        };
+
+        let currentPeriod = 'month';
+        let currentData = turfData.month;
+
+        // Function to render table
+        function renderTable(data) {
+            const tbody = document.getElementById('turfTableBody');
+            tbody.innerHTML = '';
+
+            data.forEach(turf => {
+                const row = document.createElement('tr');
+                row.setAttribute('data-owner', turf.owner);
+                row.setAttribute('data-pincode', turf.pincode);
+
+                const growthClass = turf.growth >= 0 ? 'positive' : 'negative';
+                const growthSign = turf.growth >= 0 ? '+' : '';
+
+                row.innerHTML = `
+                    <td>
+                        <div class="turf-name-cell">
+                            <div class="turf-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                    <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <span>${turf.name}</span>
+                        </div>
+                    </td>
+                    <td>${turf.bookings}</td>
+                    <td class="revenue-cell">₹${turf.revenue.toLocaleString()}</td>
+                    <td><span class="growth-badge ${growthClass}">${growthSign}${turf.growth}%</span></td>
+                    <td>
+                        <button class="action-arrow">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </td>
+                `;
+
+                tbody.appendChild(row);
+            });
+
+            // Update footer text
+            updateFooterText();
+        }
+
+        // Function to update footer text based on selected period
+        function updateFooterText() {
+            const footerInfo = document.querySelector('.footer-info');
+            const startDate = document.getElementById('startDate').value;
+            const endDate = document.getElementById('endDate').value;
+
+            if (startDate && endDate) {
+                const start = new Date(startDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+                const end = new Date(endDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+                footerInfo.textContent = `Showing revenue from ${start} to ${end}`;
+            } else {
+                const periodText = {
+                    week: 'this week',
+                    month: 'this month',
+                    year: 'this year'
+                };
+                footerInfo.textContent = `Showing revenue for ${periodText[currentPeriod]}`;
+            }
+        }
+
+        // Time filter buttons
+        const timeFilterBtns = document.querySelectorAll('.time-filter-btn');
+        timeFilterBtns.forEach((btn, index) => {
+            btn.addEventListener('click', function() {
+                timeFilterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                // Clear custom date inputs
+                document.getElementById('startDate').value = '';
+                document.getElementById('endDate').value = '';
+
+                // Determine period based on button text
+                const buttonText = this.textContent.toLowerCase();
+                if (buttonText.includes('week')) {
+                    currentPeriod = 'week';
+                    currentData = turfData.week;
+                } else if (buttonText.includes('month')) {
+                    currentPeriod = 'month';
+                    currentData = turfData.month;
+                } else if (buttonText.includes('year')) {
+                    currentPeriod = 'year';
+                    currentData = turfData.year;
+                }
+
+                renderTable(currentData);
+            });
+        });
+
+        // Custom date range functionality
+        const startDateInput = document.getElementById('startDate');
+        const endDateInput = document.getElementById('endDate');
+
+        function handleCustomDateRange() {
+            const startDate = startDateInput.value;
+            const endDate = endDateInput.value;
+
+            if (startDate && endDate) {
+                // Remove active class from time filter buttons
+                timeFilterBtns.forEach(b => b.classList.remove('active'));
+
+                // Calculate days difference
+                const start = new Date(startDate);
+                const end = new Date(endDate);
+                const daysDiff = Math.ceil((end - start) / (1000 * 60 * 60 * 24));
+
+                // Select appropriate data based on range
+                if (daysDiff <= 7) {
+                    currentData = turfData.week;
+                } else if (daysDiff <= 31) {
+                    currentData = turfData.month;
+                } else {
+                    currentData = turfData.year;
+                }
+
+                renderTable(currentData);
+            }
+        }
+
+        startDateInput.addEventListener('change', handleCustomDateRange);
+        endDateInput.addEventListener('change', handleCustomDateRange);
+
+        // Search functionality with current filtered data
+        const searchInput = document.getElementById('turfSearch');
+
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase().trim();
+            const tableRows = document.querySelectorAll('#turfTableBody tr');
+
+            tableRows.forEach(row => {
+                const turfName = row.querySelector('.turf-name-cell span').textContent.toLowerCase();
+                const ownerName = row.getAttribute('data-owner').toLowerCase();
+                const pincode = row.getAttribute('data-pincode');
+
+                const matchesSearch = turfName.includes(searchTerm) || 
+                                     ownerName.includes(searchTerm) || 
+                                     pincode.includes(searchTerm);
+
+                if (matchesSearch) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        });
+
+        // Pagination buttons
+        document.getElementById('prevBtn').addEventListener('click', function() {
+            console.log('Previous page');
+            // Add pagination logic here
+        });
+
+        document.getElementById('nextBtn').addEventListener('click', function() {
+            console.log('Next page');
+            // Add pagination logic here
+        });
+
+        // Initialize table with default data (this month)
+        renderTable(currentData);
+    </script>
+</body>
+</html>

@@ -1,0 +1,664 @@
+/* Admin Management Styles */
+
+/* Tabs */
+.admin-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #F9FAFB;
+    padding: 4px;
+}
+
+.tab-button {
+    flex: 1;
+    padding: 12px 24px;
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: #6B7280;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.tab-button:hover {
+    color: #1F2937;
+    background-color: #F3F4F6;
+}
+
+.tab-button.active {
+    background-color: #111827;
+    color: #FFFFFF;
+}
+
+/* Tab Content */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Tab Header */
+.tab-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.search-container {
+    position: relative;
+    flex: 1;
+    max-width: 400px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9CA3AF;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 16px 12px 48px;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #1F2937;
+    background-color: #FFFFFF;
+    transition: all 0.2s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.search-input::placeholder {
+    color: #9CA3AF;
+}
+
+/* Add Admin Button */
+.add-admin-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: #111827;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.add-admin-button:hover {
+    background-color: #1F2937;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.add-admin-button svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Admin Table */
+.admin-table-container {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table thead {
+    background-color: #F9FAFB;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.admin-table th {
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6B7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.admin-table tbody tr {
+    border-bottom: 1px solid #F3F4F6;
+    transition: background-color 0.2s ease;
+}
+
+.admin-table tbody tr:hover {
+    background-color: #F9FAFB;
+}
+
+.admin-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.admin-table td {
+    padding: 20px;
+    font-size: 14px;
+    color: #1F2937;
+}
+
+/* Admin Info Cell */
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #111827;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.admin-name {
+    font-weight: 500;
+    color: #1F2937;
+}
+
+.admin-email {
+    font-size: 14px;
+    color: #6B7280;
+}
+
+/* Role Badge */
+.role-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #4B5563;
+}
+
+.role-badge svg {
+    width: 16px;
+    height: 16px;
+    color: #9CA3AF;
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.status-active {
+    background-color: #D1FAE5;
+    color: #065F46;
+}
+
+.status-inactive {
+    background-color: #F3F4F6;
+    color: #6B7280;
+}
+
+/* Last Login */
+.last-login {
+    font-size: 14px;
+    color: #6B7280;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.action-button {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    color: #6B7280;
+}
+
+.action-button.edit {
+    color: #3B82F6;
+}
+
+.action-button.view {
+    color: #6B7280;
+}
+
+.action-button.disable {
+    color: #EF4444;
+}
+
+.action-button.enable {
+    color: #10B981;
+}
+
+.action-button.delete {
+    color: #EF4444;
+}
+
+.action-button:hover {
+    background-color: #F3F4F6;
+}
+
+.action-button.edit:hover {
+    background-color: #DBEAFE;
+}
+
+.action-button.view:hover {
+    background-color: #F3F4F6;
+}
+
+.action-button.disable:hover {
+    background-color: #FEE2E2;
+}
+
+.action-button.enable:hover {
+    background-color: #D1FAE5;
+}
+
+.action-button.delete:hover {
+    background-color: #FEE2E2;
+}
+
+.action-button svg {
+    width: 18px;
+    height: 18px;
+}
+
+.action-button.edit svg,
+.action-button.edit svg path,
+.action-button.edit svg circle {
+    stroke: #3B82F6 !important;
+}
+
+.action-button.view svg,
+.action-button.view svg path,
+.action-button.view svg circle {
+    stroke: #6B7280 !important;
+}
+
+.action-button.disable svg,
+.action-button.disable svg path,
+.action-button.disable svg circle {
+    stroke: #EF4444 !important;
+}
+
+.action-button.enable svg,
+.action-button.enable svg path,
+.action-button.enable svg circle {
+    stroke: #10B981 !important;
+}
+
+.action-button.delete svg,
+.action-button.delete svg path {
+    stroke: #EF4444 !important;
+}
+
+/* Roles Grid */
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 24px;
+}
+
+/* Role Card */
+.role-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.2s ease;
+}
+
+.role-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-color: #D1D5DB;
+}
+
+.role-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.role-icon-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.role-icon-title svg {
+    width: 24px;
+    height: 24px;
+    color: #6B7280;
+}
+
+.role-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0;
+}
+
+.edit-role-button {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.edit-role-button:hover {
+    background-color: #F3F4F6;
+    border-color: #D1D5DB;
+}
+
+.edit-role-button svg {
+    width: 18px;
+    height: 18px;
+    color: #6B7280;
+}
+
+.role-description {
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.role-permissions {
+    border-top: 1px solid #F3F4F6;
+    padding-top: 16px;
+}
+
+.permission-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 12px;
+}
+
+.permission-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.permission-tag {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #EFF6FF;
+    color: #1E40AF;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Audit Table */
+.audit-table-container {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.audit-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.audit-table thead {
+    background-color: #F9FAFB;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.audit-table th {
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6B7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.audit-table tbody tr {
+    border-bottom: 1px solid #F3F4F6;
+    transition: background-color 0.2s ease;
+}
+
+.audit-table tbody tr:hover {
+    background-color: #F9FAFB;
+}
+
+.audit-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.audit-table td {
+    padding: 20px;
+    font-size: 14px;
+    color: #1F2937;
+}
+
+/* Timestamp */
+.timestamp {
+    font-size: 14px;
+    color: #6B7280;
+}
+
+/* Audit Admin Info */
+.audit-admin {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.audit-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #111827;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.audit-name {
+    font-weight: 500;
+    color: #1F2937;
+    font-size: 14px;
+}
+
+/* Action Badge */
+.action-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.action-badge svg {
+    width: 14px;
+    height: 14px;
+}
+
+.action-approved {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+.action-updated {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+.action-created {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+.action-processed {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+.action-deactivated {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+/* Audit Details */
+.audit-details {
+    font-size: 14px;
+    color: #4B5563;
+}
+
+/* IP Address */
+.ip-address {
+    font-size: 14px;
+    color: #6B7280;
+    font-family: 'Courier New', monospace;
+}
+
+/* Filter Date Button */
+.filter-date-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: #FFFFFF;
+    color: #1F2937;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.filter-date-button:hover {
+    background-color: #F9FAFB;
+    border-color: #D1D5DB;
+}
+
+.filter-date-button svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Help Button */
+.help-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+}
+
+.help-button:hover {
+    background-color: #F9FAFB;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.help-button span {
+    font-size: 20px;
+    font-weight: 600;
+    color: #6B7280;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .roles-grid {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-tabs {
+        flex-direction: column;
+    }
+    
+    .tab-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .search-container {
+        max-width: none;
+    }
+    
+    .roles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .admin-table-container,
+    .audit-table-container {
+        overflow-x: auto;
+    }
+    
+    .admin-table,
+    .audit-table {
+        min-width: 800px;
+    }
+}

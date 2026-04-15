@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayIndia Admin - Payments</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .user-profile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            padding: 8px;
+            margin: -8px;
+            border-radius: 8px;
+            transition: background-color 0.2s ease;
+        }
+        .user-profile-link:hover {
+            background-color: #F5F5F5;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-logo">PlayIndia Admin</h1>
+                <p class="sidebar-subtitle">Financial Management</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="2" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="payments.html" class="nav-item active">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2C7.79 2 6 3.79 6 6C6 8.21 7.79 10 10 10C12.21 10 14 8.21 14 6C14 3.79 12.21 2 10 2ZM10 18C10 18 4 18 4 16C4 13.33 6.67 12 10 12C13.33 12 16 13.33 16 16C16 18 10 18 10 18Z" fill="currentColor"/>
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 5V11M7 8H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Payments</span>
+                </a>
+
+                <a href="settlements.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 2H14C15.1 2 16 2.9 16 4V16C16 17.1 15.1 18 14 18H6C4.9 18 4 17.1 4 16V4C4 2.9 4.9 2 6 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <line x1="6" y1="6" x2="14" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="10" x2="14" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span>Settlements</span>
+                </a>
+
+                <a href="#configuration" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 2V4M10 16V18M18 10H16M4 10H2M15.5 4.5L14.1 5.9M5.9 14.1L4.5 15.5M15.5 15.5L14.1 14.1M5.9 5.9L4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Configuration</span>
+                </a>
+
+                <a href="admin-management.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="7" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="14" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M2 17C2 14 4 12 7 12C10 12 12 14 12 17M14 12C17 12 19 14 19 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Admin Management</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="super_admin_profile.html" class="user-profile-link">
+                    <div class="user-avatar">A</div>
+                    <div class="user-info">
+                        <div class="user-name">Admin User</div>
+                        <div class="user-role">Super Admin</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <button class="close-button" onclick="window.history.back()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <h2 class="page-title">Payments</h2>
+                <div class="date-display">Wednesday, February 11, 2026</div>
+            </div>
+
+            <div class="dashboard-content">
+                <!-- Summary Cards -->
+                <div class="stats-grid">
+                    <!-- Total Payments Received -->
+                    <div class="stat-card" onclick="window.location.href='turf-payments.html'" style="cursor: pointer; transition: transform 0.2s;" onmouseenter="this.style.transform='translateY(-4px)'" onmouseleave="this.style.transform='translateY(0)'">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label" style="color: #9CA3AF; font-size: 15px; margin-bottom: 8px;">Total Payments Received</div>
+                                <div class="stat-value">₹18,900</div>
+                                <div class="stat-change positive" style="margin-bottom: 16px;">
+                                    <span style="color: #10B981; font-size: 14px; font-weight: 500;">7 completed transactions</span>
+                                </div>
+                                <a href="turf-payments.html" class="stat-link" style="color: #3B82F6; text-decoration: none; font-size: 14px;">
+                                    See all payments
+                                    <svg style="display: inline; width: 16px; height: 16px; vertical-align: middle; margin-left: 4px;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="stat-icon" style="width: 56px; height: 56px; background: #D1FAE5; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <text x="12" y="16" font-size="20" text-anchor="middle" fill="#10B981" font-weight="bold">₹</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Platform Fees Collected -->
+                    <div class="stat-card" onclick="window.location.href='platform-fees.html'" style="cursor: pointer; transition: transform 0.2s;" onmouseenter="this.style.transform='translateY(-4px)'" onmouseleave="this.style.transform='translateY(0)'">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label" style="color: #9CA3AF; font-size: 15px; margin-bottom: 8px;">Platform Fees Collected</div>
+                                <div class="stat-value">₹1,890</div>
+                                <div class="stat-change" style="margin-bottom: 16px;">
+                                    <span style="color: #6B7280; font-size: 14px;">10.0% of total</span>
+                                </div>
+                                <a href="platform-fees.html" class="stat-link" style="color: #3B82F6; text-decoration: none; font-size: 14px;">
+                                    See all fees
+                                    <svg style="display: inline; width: 16px; height: 16px; vertical-align: middle; margin-left: 4px;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="stat-icon" style="width: 56px; height: 56px; background: #DBEAFE; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="3" y="6" width="18" height="12" rx="2" stroke="#3B82F6" stroke-width="2" fill="none"/>
+                                    <line x1="3" y1="10" x2="21" y2="10" stroke="#3B82F6" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pending Payments -->
+                    <div class="stat-card" onclick="window.location.href='payment-pending.html'" style="cursor: pointer; transition: transform 0.2s;" onmouseenter="this.style.transform='translateY(-4px)'" onmouseleave="this.style.transform='translateY(0)'">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label" style="color: #9CA3AF; font-size: 15px; margin-bottom: 8px;">Pending Payments</div>
+                                <div class="stat-value">2</div>
+                                <div class="stat-change" style="margin-bottom: 16px;">
+                                    <span style="color: #F59E0B; font-size: 14px; font-weight: 500;">Requires attention</span>
+                                </div>
+                                <a href="payment-pending.html" class="stat-link" style="color: #3B82F6; text-decoration: none; font-size: 14px;">
+                                    See all pending
+                                    <svg style="display: inline; width: 16px; height: 16px; vertical-align: middle; margin-left: 4px;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="stat-icon" style="width: 56px; height: 56px; background: #FEF3C7; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="9" stroke="#F59E0B" stroke-width="2" fill="none"/>
+                                    <line x1="12" y1="7" x2="12" y2="13" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+                                    <circle cx="12" cy="16" r="1" fill="#F59E0B"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Refunds Initiated -->
+                    <div class="stat-card" onclick="window.location.href='refunds.html'" style="cursor: pointer; transition: transform 0.2s;" onmouseenter="this.style.transform='translateY(-4px)'" onmouseleave="this.style.transform='translateY(0)'">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label" style="color: #9CA3AF; font-size: 15px; margin-bottom: 8px;">Refunds Initiated</div>
+                                <div class="stat-value">2</div>
+                                <div class="stat-change" style="margin-bottom: 16px;">
+                                    <span style="color: #EF4444; font-size: 14px; font-weight: 500;">Processing refunds</span>
+                                </div>
+                                <a href="refunds.html" class="stat-link" style="color: #3B82F6; text-decoration: none; font-size: 14px;">
+                                    See all refunds
+                                    <svg style="display: inline; width: 16px; height: 16px; vertical-align: middle; margin-left: 4px;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="stat-icon" style="width: 56px; height: 56px; background: #FEE2E2; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="9" stroke="#EF4444" stroke-width="2" fill="none"/>
+                                    <path d="M8 12H16M8 12L11 9M8 12L11 15" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Transactions -->
+                <div class="transactions-card" style="margin-top: 30px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                        <h3 class="transactions-title" style="margin: 0;">Recent Transactions</h3>
+                        <button class="export-button">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Export List
+                        </button>
+                    </div>
+
+                    <div style="display: flex; gap: 16px; margin-bottom: 24px;">
+                        <div style="position: relative; flex: 1;">
+                            <svg style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #9CA3AF;" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
+                                <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <input type="text" id="searchInput" class="search-input" placeholder="Search by customer, payment ID, turf, pincode..." style="width: 100%; padding: 14px 16px 14px 48px; border: 1.5px solid #E5E7EB; border-radius: 10px; font-size: 15px;">
+                        </div>
+                        <select id="statusFilter" style="padding: 14px 40px 14px 16px; border: 1.5px solid #E5E7EB; border-radius: 10px; font-size: 15px; background: white; cursor: pointer; min-width: 150px;">
+                            <option value="">All Status</option>
+                            <option value="completed">Completed</option>
+                            <option value="pending">Pending</option>
+                        </select>
+                    </div>
+
+                    <div class="transactions-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th style="color: #6B7280; font-weight: 600; padding: 12px; text-align: left;">Payment ID</th>
+                                    <th style="color: #6B7280; font-weight: 600; padding: 12px; text-align: left;">Date & Time</th>
+                                    <th style="color: #6B7280; font-weight: 600; padding: 12px; text-align: left;">Customer</th>
+                                    <th style="color: #6B7280; font-weight: 600; padding: 12px; text-align: left;">Turf</th>
+                                    <th style="color: #6B7280; font-weight: 600; padding: 12px; text-align: right;">Amount</th>
+                                    <th style="color: #6B7280; font-weight: 600; padding: 12px; text-align: center;">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="transactionsBody">
+                                <!-- Transactions will be populated by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="payments.js"></script>
+</body>
+</html>

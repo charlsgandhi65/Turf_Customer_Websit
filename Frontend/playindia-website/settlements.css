@@ -1,0 +1,274 @@
+/* Settlements Page Specific Styles */
+
+/* Settlement Stats Grid */
+.settlement-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.settlement-stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.settlement-stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.pending-card:hover {
+    border-color: #F59E0B;
+}
+
+.approved-card:hover {
+    border-color: #10B981;
+}
+
+.processing-card:hover {
+    border-color: #3B82F6;
+}
+
+.completed-card:hover {
+    border-color: #6B7280;
+}
+
+.settlement-stat-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.settlement-stat-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.warning-icon {
+    background: #FEF3C7;
+}
+
+.success-icon {
+    background: #D1FAE5;
+}
+
+.info-icon {
+    background: #DBEAFE;
+}
+
+.completed-icon {
+    background: #F3F4F6;
+}
+
+.settlement-stat-content {
+    flex: 1;
+}
+
+.settlement-stat-label {
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 8px;
+}
+
+.settlement-stat-count {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1F2937;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.settlement-stat-amount {
+    font-size: 18px;
+    font-weight: 600;
+    color: #F59E0B;
+    margin-bottom: 12px;
+}
+
+.completed-card .settlement-stat-amount {
+    color: #6B7280;
+}
+
+.settlement-stat-status {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.approved-status {
+    color: #10B981;
+}
+
+.processing-status {
+    color: #3B82F6;
+}
+
+.settlement-stat-link {
+    font-size: 14px;
+    color: #6B7280;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.settlement-stat-card:hover .settlement-stat-link {
+    color: #FF6B00;
+}
+
+/* Settlements Table Section */
+.settlements-section {
+    margin-top: 40px;
+}
+
+.settlements-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.settlements-table-container {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+.settlements-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.settlements-table thead {
+    background: #F9FAFB;
+}
+
+.settlements-table th {
+    text-align: left;
+    padding: 16px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #6B7280;
+    border-bottom: 2px solid #E5E7EB;
+}
+
+.settlements-table th:last-child {
+    text-align: right;
+}
+
+.settlements-table td {
+    padding: 20px 12px;
+    font-size: 15px;
+    color: #1F2937;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+.settlements-table tbody tr {
+    transition: background-color 0.2s;
+}
+
+.settlements-table tbody tr:hover {
+    background-color: #F9FAFB;
+}
+
+.settlement-id {
+    font-weight: 500;
+    color: #374151;
+}
+
+.settlement-operator {
+    font-weight: 500;
+    color: #1F2937;
+}
+
+.settlement-payout {
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.settlement-status {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.status-pending {
+    background-color: #FEF3C7;
+    color: #D97706;
+}
+
+.status-approved {
+    background-color: #D1FAE5;
+    color: #059669;
+}
+
+.status-processing {
+    background-color: #DBEAFE;
+    color: #2563EB;
+}
+
+.status-completed {
+    background-color: #D1FAE5;
+    color: #059669;
+}
+
+.settlement-action {
+    text-align: right;
+}
+
+.view-link {
+    color: #3B82F6;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.view-link:hover {
+    color: #2563EB;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .settlement-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .settlement-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settlement-stat-count {
+        font-size: 28px;
+    }
+
+    .settlement-stat-amount {
+        font-size: 16px;
+    }
+
+    .settlements-table-container {
+        padding: 16px;
+    }
+
+    .settlements-table th,
+    .settlements-table td {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+}

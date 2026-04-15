@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayIndia Admin - Overview</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .user-profile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            padding: 8px;
+            margin: -8px;
+            border-radius: 8px;
+            transition: background-color 0.2s ease;
+        }
+        .user-profile-link:hover {
+            background-color: #F5F5F5;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-logo">PlayIndia Admin</h1>
+                <p class="sidebar-subtitle">Financial Management</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item active">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="2" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="payments.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2C7.79 2 6 3.79 6 6C6 8.21 7.79 10 10 10C12.21 10 14 8.21 14 6C14 3.79 12.21 2 10 2ZM10 18C10 18 4 18 4 16C4 13.33 6.67 12 10 12C13.33 12 16 13.33 16 16C16 18 10 18 10 18Z" fill="currentColor"/>
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 5V11M7 8H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Payments</span>
+                </a>
+
+                <a href="settlements.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 2H14C15.1 2 16 2.9 16 4V16C16 17.1 15.1 18 14 18H6C4.9 18 4 17.1 4 16V4C4 2.9 4.9 2 6 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <line x1="6" y1="6" x2="14" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="10" x2="14" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span>Settlements</span>
+                </a>
+
+                <a href="#configuration" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 2V4M10 16V18M18 10H16M4 10H2M15.5 4.5L14.1 5.9M5.9 14.1L4.5 15.5M15.5 15.5L14.1 14.1M5.9 5.9L4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Configuration</span>
+                </a>
+
+                <a href="admin-management.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="7" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="14" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M2 17C2 14 4 12 7 12C10 12 12 14 12 17M14 12C17 12 19 14 19 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Admin Management</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="super_admin_profile.html" class="user-profile-link">
+                    <div class="user-avatar">A</div>
+                    <div class="user-info">
+                        <div class="user-name">Admin User</div>
+                        <div class="user-role">Super Admin</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <button class="close-button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <h2 class="page-title">Overview</h2>
+                <div class="date-display">Saturday, January 31, 2026</div>
+            </div>
+
+            <div class="dashboard-content">
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <button class="stat-card clickable" onclick="window.location.href='city-revenue.html'">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label">Total Revenue</div>
+                                <div class="stat-value" id="totalRevenue">₹--</div>
+                                <div class="stat-change positive">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4 10L8 6L12 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    +12.5% <span class="stat-period">vs last month</span>
+                                </div>
+                                <a href="city-revenue.html" class="stat-link">View by city →</a>
+                            </div>
+                            <div class="stat-icon dollar">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M16 6V26M12 10H17C18.1046 10 19 10.8954 19 12C19 13.1046 18.1046 14 17 14H12M12 14H18C19.1046 14 20 14.8954 20 16C20 17.1046 19.1046 18 18 18H12M12 14V18M12 10V18M12 18V22" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </button>
+
+                    <button class="stat-card clickable" onclick="window.location.href='platform-fees.html'">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label">Platform Earnings</div>
+                                <div class="stat-value" id="platformEarnings">₹--</div>
+                                <div class="stat-change positive">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4 10L8 6L12 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    +8.2% <span class="stat-period">vs last month</span>
+                                </div>
+                                <a href="platform-fees.html" class="stat-link">View platform fees →</a>
+                            </div>
+                            <div class="stat-icon card">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="4" y="8" width="24" height="16" rx="2" stroke="#3B82F6" stroke-width="2" fill="none"/>
+                                    <line x1="4" y1="14" x2="28" y2="14" stroke="#3B82F6" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </button>
+
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label">Total Payouts</div>
+                                <div class="stat-value">₹2,37,000</div>
+                                <div class="stat-change positive">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4 10L8 6L12 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    +15.3% <span class="stat-period">vs last month</span>
+                                </div>
+                            </div>
+                            <div class="stat-icon building">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="8" y="6" width="16" height="20" rx="1" stroke="#9333EA" stroke-width="2" fill="none"/>
+                                    <rect x="12" y="10" width="3" height="3" fill="#9333EA"/>
+                                    <rect x="17" y="10" width="3" height="3" fill="#9333EA"/>
+                                    <rect x="12" y="15" width="3" height="3" fill="#9333EA"/>
+                                    <rect x="17" y="15" width="3" height="3" fill="#9333EA"/>
+                                    <rect x="14" y="22" width="4" height="4" fill="#9333EA"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="stat-card clickable" onclick="window.location.href='platform-operators.html'">
+                        <div class="stat-header">
+                            <div>
+                                <div class="stat-label">Active Operators</div>
+                                <div class="stat-value">24</div>
+                                <div class="stat-change positive">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4 10L8 6L12 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    +2 <span class="stat-period">vs last month</span>
+                                </div>
+                                <a href="platform-operators.html" class="stat-link">View all operators →</a>
+                            </div>
+                            <div class="stat-icon people">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="10" r="4" stroke="#FF6B00" stroke-width="2" fill="none"/>
+                                    <circle cx="20" cy="10" r="4" stroke="#FF6B00" stroke-width="2" fill="none"/>
+                                    <path d="M4 24C4 20 8 18 12 18C16 18 20 20 20 24M20 18C24 18 28 20 28 24" stroke="#FF6B00" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="charts-grid">
+                    <div class="chart-card">
+                        <h3 class="chart-title">Revenue & Payouts Trend</h3>
+                        <div class="chart-container">
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="chart-card">
+                        <h3 class="chart-title">Revenue by Sport Category</h3>
+                        <div class="chart-container">
+                            <canvas id="sportChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Transactions -->
+                <div class="transactions-card">
+                    <h3 class="transactions-title">Recent Transactions</h3>
+                    <div class="transactions-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Type</th>
+                                    <th>Operator/Customer</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>2024-12-17</td>
+                                    <td><span class="type-badge payment">Payment</span></td>
+                                    <td>Customer #1245</td>
+                                    <td>₹2,500</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2024-12-17</td>
+                                    <td><span class="type-badge payout">Payout</span></td>
+                                    <td>SportZone Arena</td>
+                                    <td>₹18,500</td>
+                                    <td><span class="status-badge processing">Processing</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2024-12-16</td>
+                                    <td><span class="type-badge payment">Payment</span></td>
+                                    <td>Customer #1244</td>
+                                    <td>₹1,800</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2024-12-16</td>
+                                    <td><span class="type-badge payout">Payout</span></td>
+                                    <td>Green Turf Club</td>
+                                    <td>₹22,300</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2024-12-16</td>
+                                    <td><span class="type-badge payment">Payment</span></td>
+                                    <td>Customer #1243</td>
+                                    <td>₹3,200</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="help-button">
+                <span>?</span>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="dashboard.js"></script>
+    <script>
+        // Fetch dashboard stats
+        async function loadDashboardStats() {
+            try {
+                const response = await fetch('http://localhost:5000/dashboard-stats');
+                const data = await response.json();
+                
+                // Format as Indian currency
+                const formatCurrency = (amount) => {
+                    return new Intl.NumberFormat('en-IN', {
+                        style: 'currency',
+                        currency: 'INR',
+                        minimumFractionDigits: 0,
+                        maximumFractionDigits: 0
+                    }).format(amount);
+                };
+                
+                if (data.total_revenue !== undefined) {
+                    document.getElementById('totalRevenue').textContent = formatCurrency(data.total_revenue);
+                }
+                
+                if (data.platform_earnings !== undefined) {
+                    document.getElementById('platformEarnings').textContent = formatCurrency(data.platform_earnings);
+                }
+            } catch (error) {
+                console.error('Error loading dashboard stats:', error);
+                document.getElementById('totalRevenue').textContent = '₹0';
+                document.getElementById('platformEarnings').textContent = '₹0';
+            }
+        }
+        
+        // Load stats when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            loadDashboardStats();
+            // Auto-refresh every 10 seconds
+            setInterval(loadDashboardStats, 10000);
+        });
+    </script>
+</body>
+</html>

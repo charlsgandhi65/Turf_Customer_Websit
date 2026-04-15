@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayIndia Admin - City Operators</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .user-profile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            padding: 8px;
+            margin: -8px;
+            border-radius: 8px;
+            transition: background-color 0.2s ease;
+        }
+        .user-profile-link:hover {
+            background-color: #F5F5F5;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-logo">PlayIndia Admin</h1>
+                <p class="sidebar-subtitle">Financial Management</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="2" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="2" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                        <rect x="11" y="11" width="7" height="7" rx="1" fill="currentColor"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="payments.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2C7.79 2 6 3.79 6 6C6 8.21 7.79 10 10 10C12.21 10 14 8.21 14 6C14 3.79 12.21 2 10 2ZM10 18C10 18 4 18 4 16C4 13.33 6.67 12 10 12C13.33 12 16 13.33 16 16C16 18 10 18 10 18Z" fill="currentColor"/>
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 5V11M7 8H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Payments</span>
+                </a>
+
+                <a href="settlements.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 2H14C15.1 2 16 2.9 16 4V16C16 17.1 15.1 18 14 18H6C4.9 18 4 17.1 4 16V4C4 2.9 4.9 2 6 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <line x1="6" y1="6" x2="14" y2="6" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="10" x2="14" y2="10" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="6" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span>Settlements</span>
+                </a>
+
+                <a href="#configuration" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M10 2V4M10 16V18M18 10H16M4 10H2M15.5 4.5L14.1 5.9M5.9 14.1L4.5 15.5M15.5 15.5L14.1 14.1M5.9 5.9L4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Configuration</span>
+                </a>
+
+                <a href="#admin" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="7" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <circle cx="14" cy="6" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M2 17C2 14 4 12 7 12C10 12 12 14 12 17M14 12C17 12 19 14 19 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>Admin Management</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="super_admin_profile.html" class="user-profile-link">
+                    <div class="user-avatar">A</div>
+                    <div class="user-info">
+                        <div class="user-name">Admin User</div>
+                        <div class="user-role">Super Admin</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-header">
+                <button class="close-button" onclick="window.location.href='index.html'">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <h2 class="page-title">City Revenue</h2>
+                <div class="date-display">Tuesday, February 3, 2026</div>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="back-link">
+                    <a href="javascript:history.back()">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Back to Mumbai Overview
+                    </a>
+                </div>
+
+                <!-- City Operators Header -->
+                <div class="citywise-header">
+                    <h3 class="citywise-title">Operators in <span id="cityNameDisplay">Mumbai</span></h3>
+                    <p class="citywise-subtitle">Manage and view operators in <span id="cityNameSubtitle">Mumbai</span></p>
+                </div>
+
+                <!-- Operator Stats -->
+                <div class="operator-stats-grid">
+                    <div class="operator-stat-card">
+                        <div class="operator-stat-icon active">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                                <line x1="4" y1="14" x2="28" y2="14" stroke="currentColor" stroke-width="2"/>
+                                <path d="M10 20L14 18L18 22L22 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="operator-stat-info">
+                            <div class="operator-stat-label">Active Operators</div>
+                            <div class="operator-stat-value" id="activeCount">2</div>
+                            <div class="operator-stat-status active">Currently operational</div>
+                        </div>
+                    </div>
+
+                    <div class="operator-stat-card">
+                        <div class="operator-stat-icon inactive">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="16" cy="16" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                                <path d="M16 12V16M16 20H16.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="operator-stat-info">
+                            <div class="operator-stat-label">Inactive Operators</div>
+                            <div class="operator-stat-value" id="inactiveCount">1</div>
+                            <div class="operator-stat-status inactive">Temporarily offline</div>
+                        </div>
+                    </div>
+
+                    <div class="operator-stat-card">
+                        <div class="operator-stat-icon total">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="10" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                                <circle cx="20" cy="10" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                                <path d="M4 24C4 20 8 18 12 18C16 18 20 20 20 24M20 18C24 18 28 20 28 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="operator-stat-info">
+                            <div class="operator-stat-label">Total Operators</div>
+                            <div class="operator-stat-value" id="totalCount">3</div>
+                            <div class="operator-stat-status total">All registered</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search and Filter -->
+                <div class="search-filter-container">
+                    <input type="text" class="search-input" id="operatorSearch" placeholder="Search by name, location, pincode, or owner...">
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="active">Active</button>
+                        <button class="filter-btn" data-filter="inactive">Inactive</button>
+                    </div>
+                </div>
+
+                <!-- Active Operators Section -->
+                <div class="operators-section" id="activeSection">
+                    <h4 class="section-title">Active Operators (<span id="activeSectionCount">2</span>)</h4>
+                    <div class="operators-grid" id="activeOperatorsGrid">
+                        <div class="operator-card" data-operator="rajesh" onclick="window.location.href='operator-details.html'" style="cursor: pointer;">
+                            <div class="operator-card-header">
+                                <h5 class="operator-owner-name">Rajesh Kumar</h5>
+                                <span class="status-badge active">Active</span>
+                            </div>
+                            <h6 class="operator-facility-name">SportZone Arena</h6>
+                            <div class="operator-location">
+                                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8 8C9.1 8 10 7.1 10 6C10 4.9 9.1 4 8 4C6.9 4 6 4.9 6 6C6 7.1 6.9 8 8 8ZM8 2C10.2 2 12 3.8 12 6C12 8.9 8 13 8 13C8 13 4 8.9 4 6C4 3.8 5.8 2 8 2Z" fill="currentColor"/>
+                                </svg>
+                                <span>Mumbai, Maharashtra</span>
+                            </div>
+                            <div class="operator-stats-new">
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Monthly Revenue</span>
+                                    <span class="stat-value-new revenue-value">₹285,000</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Total Bookings</span>
+                                    <span class="stat-value-new">1245</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Rating</span>
+                                    <span class="stat-value-new rating-value">⭐ 4.8</span>
+                                </div>
+                            </div>
+                            <div class="sport-tags">
+                                <span class="sport-tag">Cricket</span>
+                                <span class="sport-tag">Football</span>
+                                <span class="sport-tag">Badminton</span>
+                            </div>
+                        </div>
+
+                        <div class="operator-card" data-operator="vijay" onclick="window.location.href='operator-details.html'" style="cursor: pointer;">
+                            <div class="operator-card-header">
+                                <h5 class="operator-owner-name">Vijay Singh</h5>
+                                <span class="status-badge active">Active</span>
+                            </div>
+                            <h6 class="operator-facility-name">Elite Sports Hub</h6>
+                            <div class="operator-location">
+                                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8 8C9.1 8 10 7.1 10 6C10 4.9 9.1 4 8 4C6.9 4 6 4.9 6 6C6 7.1 6.9 8 8 8ZM8 2C10.2 2 12 3.8 12 6C12 8.9 8 13 8 13C8 13 4 8.9 4 6C4 3.8 5.8 2 8 2Z" fill="currentColor"/>
+                                </svg>
+                                <span>Mumbai, Maharashtra</span>
+                            </div>
+                            <div class="operator-stats-new">
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Monthly Revenue</span>
+                                    <span class="stat-value-new revenue-value">₹168,000</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Total Bookings</span>
+                                    <span class="stat-value-new">756</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Rating</span>
+                                    <span class="stat-value-new rating-value">⭐ 4.6</span>
+                                </div>
+                            </div>
+                            <div class="sport-tags">
+                                <span class="sport-tag">Cricket</span>
+                                <span class="sport-tag">Football</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inactive Operators Section -->
+                <div class="operators-section" id="inactiveSection">
+                    <h4 class="section-title inactive-title">Inactive Operators (<span id="inactiveSectionCount">1</span>)</h4>
+                    <div class="operators-grid" id="inactiveOperatorsGrid">
+                        <div class="operator-card inactive" data-operator="suresh" onclick="window.location.href='operator-details.html'" style="cursor: pointer;">
+                            <div class="operator-card-header">
+                                <h5 class="operator-owner-name">Suresh Iyer</h5>
+                                <span class="status-badge inactive">Inactive</span>
+                            </div>
+                            <h6 class="operator-facility-name">City Sports Center</h6>
+                            <div class="operator-location">
+                                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8 8C9.1 8 10 7.1 10 6C10 4.9 9.1 4 8 4C6.9 4 6 4.9 6 6C6 7.1 6.9 8 8 8ZM8 2C10.2 2 12 3.8 12 6C12 8.9 8 13 8 13C8 13 4 8.9 4 6C4 3.8 5.8 2 8 2Z" fill="currentColor"/>
+                                </svg>
+                                <span>Mumbai, Maharashtra - 600001</span>
+                            </div>
+                            <div class="inactive-notice">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                                    <path d="M8 5V8M8 11H8.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                                <div>
+                                    <div class="notice-title">Temporarily closed for renovation</div>
+                                    <div class="notice-date">Since: 11/1/2024</div>
+                                </div>
+                            </div>
+                            <div class="operator-stats-new">
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Total Bookings</span>
+                                    <span class="stat-value-new">234</span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label-new">Rating</span>
+                                    <span class="stat-value-new rating-value">⭐ 4.2</span>
+                                </div>
+                            </div>
+                            <div class="sport-tags">
+                                <span class="sport-tag">Badminton</span>
+                                <span class="sport-tag">Tennis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="help-button">
+                <span>?</span>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Get city name from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const cityName = urlParams.get('city') || 'Mumbai';
+        document.getElementById('cityNameDisplay').textContent = cityName;
+        document.getElementById('cityNameSubtitle').textContent = cityName;
+        
+        // Update back link text
+        const backLink = document.querySelector('.back-link a');
+        backLink.innerHTML = `
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Back to ${cityName} Overview
+        `;
+
+        // Search functionality
+        const searchInput = document.getElementById('operatorSearch');
+        const operatorCards = document.querySelectorAll('.operator-card');
+
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase().trim();
+
+            operatorCards.forEach(card => {
+                const ownerName = card.querySelector('.operator-owner-name')?.textContent.toLowerCase() || '';
+                const facilityName = card.querySelector('.operator-facility-name')?.textContent.toLowerCase() || '';
+                const location = card.querySelector('.operator-location span')?.textContent.toLowerCase() || '';
+
+                const matchesSearch = ownerName.includes(searchTerm) || 
+                                     facilityName.includes(searchTerm) || 
+                                     location.includes(searchTerm);
+
+                if (matchesSearch) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            updateSectionCounts();
+        });
+
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const activeSection = document.getElementById('activeSection');
+        const inactiveSection = document.getElementById('inactiveSection');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+
+                const filterType = this.getAttribute('data-filter');
+
+                if (filterType === 'all') {
+                    activeSection.style.display = '';
+                    inactiveSection.style.display = '';
+                } else if (filterType === 'active') {
+                    activeSection.style.display = '';
+                    inactiveSection.style.display = 'none';
+                } else if (filterType === 'inactive') {
+                    activeSection.style.display = 'none';
+                    inactiveSection.style.display = '';
+                }
+            });
+        });
+
+        // Update section counts
+        function updateSectionCounts() {
+            const activeCards = document.querySelectorAll('#activeOperatorsGrid .operator-card');
+            const visibleActiveCards = Array.from(activeCards).filter(card => card.style.display !== 'none');
+            document.getElementById('activeSectionCount').textContent = visibleActiveCards.length;
+
+            const inactiveCards = document.querySelectorAll('#inactiveOperatorsGrid .operator-card');
+            const visibleInactiveCards = Array.from(inactiveCards).filter(card => card.style.display !== 'none');
+            document.getElementById('inactiveSectionCount').textContent = visibleInactiveCards.length;
+        }
+    </script>
+</body>
+</html>

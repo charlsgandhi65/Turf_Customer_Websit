@@ -1,0 +1,320 @@
+/* Approved Settlements Page Styles */
+
+/* Content Header Customization */
+.content-header .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.content-header .date-display {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.content-header .export-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #1f2937;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.content-header .export-btn:hover {
+    background: #111827;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.content-header .export-btn svg {
+    width: 16px;
+    height: 16px;
+}
+
+.approved-content {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Filters Section */
+.approval-filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6b7280;
+}
+
+.search-group {
+    position: relative;
+}
+
+.search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    position: absolute;
+    left: 12px;
+    width: 16px;
+    height: 16px;
+    pointer-events: none;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 10px 12px 10px 36px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: #FF6B00;
+    box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.1);
+}
+
+.filter-select {
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-select:focus {
+    outline: none;
+    border-color: #FF6B00;
+    box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.1);
+}
+
+/* Date Range Picker */
+.date-range-picker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.date-input {
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.date-input:focus {
+    outline: none;
+    border-color: #FF6B00;
+    box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.1);
+}
+
+.date-separator {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Table Styles */
+.settlements-table-container {
+    overflow-y: auto;
+    max-height: 600px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.settlements-table-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.settlements-table-container::-webkit-scrollbar-track {
+    background: #f3f4f6;
+    border-radius: 4px;
+}
+
+.settlements-table-container::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 4px;
+}
+
+.settlements-table-container::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+.settlements-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.settlements-table thead {
+    position: sticky;
+    top: 0;
+    background: #f9fafb;
+    z-index: 10;
+}
+
+.settlements-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.settlements-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: background-color 0.2s ease;
+}
+
+.settlements-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.settlements-table td {
+    padding: 16px;
+    font-size: 14px;
+    color: #1f2937;
+}
+
+.operator-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.operator-name {
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.operator-id {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Policy Badge */
+.policy-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.policy-badge.platform-fee {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.policy-badge.percentage {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.policy-badge.monthly-rent {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-badge.approved {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+/* Pay Now Button */
+.pay-btn {
+    padding: 8px 16px;
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pay-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);
+}
+
+.pay-btn:active {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .approval-filters {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .settlements-table-container {
+        max-height: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .approved-content {
+        padding: 16px;
+    }
+
+    .settlements-table-container {
+        max-height: 400px;
+    }
+
+    .settlements-table th,
+    .settlements-table td {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .pay-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
