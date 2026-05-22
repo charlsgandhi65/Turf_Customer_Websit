@@ -1,0 +1,316 @@
+2026-05-10 13:37:44,367 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-10 13:37:44,373 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.118:5001
+2026-05-10 13:37:44,373 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-10 13:43:09,633 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-10 13:43:09,634 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-10 13:43:09,634 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-10 13:43:11,524 - db - INFO - Customer DB connection established
+2026-05-10 13:43:11,526 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-10 13:43:11,531 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.118:5001
+2026-05-10 13:43:11,532 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-10 13:44:42,048 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-10 13:44:42,049 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-10 13:44:42,049 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-10 13:44:44,065 - db - INFO - Customer DB connection established
+2026-05-10 13:44:44,067 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-10 13:44:44,073 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.118:5001
+2026-05-10 13:44:44,074 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-10 13:47:29,107 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-10 13:47:29,107 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-10 13:47:29,107 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-10 13:47:31,138 - db - INFO - Customer DB connection established
+2026-05-10 13:47:31,140 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-10 13:47:31,147 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.118:5001
+2026-05-10 13:47:31,147 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-10 14:03:57,177 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:03:57] "GET / HTTP/1.1" 200 -
+2026-05-10 14:03:57,203 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:03:57] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:03:57,204 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:03:57] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:03:57,205 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:03:57] "GET /manifest.json HTTP/1.1" 200 -
+2026-05-10 14:03:57,217 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:03:57] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:03:57,218 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:03:57] "GET /favicon.ico HTTP/1.1" 200 -
+2026-05-10 14:04:01,258 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:04:01] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:04:01,274 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:04:01] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:04:01,275 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:04:01] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:04:01,275 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:04:01] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:04:01,282 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:04:01] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:04:01,283 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:04:01] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:04:15,494 - werkzeug - INFO - 192.168.0.118 - - [10/May/2026 14:04:15] "GET / HTTP/1.1" 200 -
+2026-05-10 14:04:15,526 - werkzeug - INFO - 192.168.0.118 - - [10/May/2026 14:04:15] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:04:15,527 - werkzeug - INFO - 192.168.0.118 - - [10/May/2026 14:04:15] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:04:15,527 - werkzeug - INFO - 192.168.0.118 - - [10/May/2026 14:04:15] "GET /manifest.json HTTP/1.1" 200 -
+2026-05-10 14:04:15,540 - werkzeug - INFO - 192.168.0.118 - - [10/May/2026 14:04:15] "GET /favicon.ico HTTP/1.1" 200 -
+2026-05-10 14:08:36,314 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:36] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:08:36,346 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:36] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:08:36,346 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:36] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:08:36,346 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:36] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:36,357 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:36] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:36,358 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:36] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:08:37,612 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:37] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:08:37,629 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:37] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:08:37,629 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:37] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:08:37,630 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:37] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:37,637 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:37] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:37,637 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:37] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,005 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,020 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:08:38,020 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:08:38,021 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,027 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,027 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,138 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,153 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:08:38,154 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,154 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:08:38,160 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,160 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,314 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,330 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:08:38,330 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:08:38,330 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,336 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,337 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,475 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,490 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:08:38,490 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,490 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:08:38,497 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,497 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,681 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,696 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/js/main.819cdc4c.js HTTP/1.1" 200 -
+2026-05-10 14:08:38,697 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:08:38,697 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,703 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:08:38,703 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:08:38] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:02,652 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:02] "GET / HTTP/1.1" 200 -
+2026-05-10 14:10:02,679 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:02] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:02,681 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:02] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:02,682 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:02] "GET /manifest.json HTTP/1.1" 200 -
+2026-05-10 14:10:02,694 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:02] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:02,695 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:02] "GET /favicon.ico HTTP/1.1" 200 -
+2026-05-10 14:10:03,880 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:03] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:03,897 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:03] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:03,897 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:03] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:03,897 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:03] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:03,904 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:03] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:03,905 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:03] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,270 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,285 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:04,285 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:04,286 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,293 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,293 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,466 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,482 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:04,482 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:04,483 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,489 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,490 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,773 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,788 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:04,789 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:04,789 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,795 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,795 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,899 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,914 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:04,915 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:04,915 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,921 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:04,921 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:04] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,063 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,079 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:05,080 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:05,080 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,086 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,087 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,250 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,265 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:05,266 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,266 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:05,273 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:05,273 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:05] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,204 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,219 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:12,220 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,220 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:12,227 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,227 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,345 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,360 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:10:12,360 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,360 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:12,368 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:10:12,369 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:12] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:10:31,767 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:31] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 200 -
+2026-05-10 14:10:31,767 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:31] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:10:31,768 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:10:31] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:31,893 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-10 14:12:31,894 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-10 14:12:31,894 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-10 14:12:33,864 - db - INFO - Customer DB connection established
+2026-05-10 14:12:33,866 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-10 14:12:33,881 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.118:5001
+2026-05-10 14:12:33,882 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-10 14:12:46,460 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:46] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:12:46,487 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:46] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:12:46,487 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:46] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:46,497 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:46] "GET /manifest.json HTTP/1.1" 200 -
+2026-05-10 14:12:46,505 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:46] "GET /favicon.ico HTTP/1.1" 200 -
+2026-05-10 14:12:46,510 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:46] "GET /logo192.png HTTP/1.1" 200 -
+2026-05-10 14:12:48,609 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:48] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:12:48,623 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:48] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:12:48,626 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:48] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:48,628 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:48] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:48,635 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:48] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:12:48,636 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:48] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:12:49,562 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:49] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:12:49,578 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:49] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:12:49,578 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:49] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:49,579 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:49] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:49,586 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:49] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:12:49,586 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:49] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,557 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,574 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:12:53,574 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:53,575 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,583 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,584 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,677 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,693 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:12:53,693 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:53,694 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,701 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:12:53,702 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:53] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,632 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,648 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,648 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:12:55,648 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:55,656 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,657 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,788 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,805 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:12:55,805 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:55,806 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,812 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2026-05-10 14:12:55,813 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:55] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:12:58,586 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:58] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:12:58,586 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:58] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:12:58,602 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:12:58] "[36mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 304 -
+2026-05-10 14:14:00,301 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:00] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:14:00,331 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:00] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:14:00,332 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:00] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:14:00,333 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:00] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:14:00,347 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:00] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:14:29,132 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:29] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:14:29,147 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:29] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:14:29,147 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:29] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:14:29,148 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:29] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:14:29,160 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:14:29] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:15:28,980 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:15:28] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:15:29,011 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:15:29] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:15:29,013 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:15:29] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:15:29,013 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:15:29] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:15:29,026 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:15:29] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:17:48,426 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:48] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:17:48,457 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:48] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:17:48,458 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:48] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:17:48,458 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:48] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:17:48,471 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:48] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:17:52,153 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:52] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:17:52,153 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:52] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:17:52,160 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:17:52] "[36mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 304 -
+2026-05-10 14:20:02,127 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:20:02] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:20:02,140 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:20:02] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:20:02,140 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:20:02] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:20:02,140 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:20:02] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:20:02,152 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:20:02] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 14:31:21,646 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-10 14:31:21,647 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-10 14:31:21,647 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-10 14:31:22,799 - db - INFO - Customer DB connection established
+2026-05-10 14:31:22,801 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-10 14:31:22,810 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.118:5001
+2026-05-10 14:31:22,810 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-10 14:31:36,718 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:31:36] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 14:31:36,790 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:31:36] "GET /static/css/main.e6c13ad2.css HTTP/1.1" 200 -
+2026-05-10 14:31:36,870 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:31:36] "GET /static/js/main.3f553aa2.js HTTP/1.1" 200 -
+2026-05-10 14:31:36,982 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:31:36] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 14:31:37,426 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 14:31:37] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-10 17:37:34,432 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-10 17:37:34,433 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-10 17:37:34,433 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-10 17:37:36,480 - db - INFO - Customer DB connection established
+2026-05-10 17:37:36,485 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-10 17:37:36,509 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.118:5001
+2026-05-10 17:37:36,510 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-10 17:37:56,593 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 17:37:56] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-10 17:37:56,630 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 17:37:56] "[36mGET /static/js/main.3f553aa2.js HTTP/1.1[0m" 304 -
+2026-05-10 17:37:56,631 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 17:37:56] "[36mGET /static/css/main.e6c13ad2.css HTTP/1.1[0m" 304 -
+2026-05-10 17:37:56,870 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 17:37:56] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-10 17:37:56,976 - werkzeug - INFO - 127.0.0.1 - - [10/May/2026 17:37:56] "[36mGET /logo192.png HTTP/1.1[0m" 304 -
+2026-05-11 14:33:50,164 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-11 14:33:50,164 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-11 14:33:50,164 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-11 14:33:52,196 - db - INFO - Customer DB connection established
+2026-05-11 14:33:52,200 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-11 14:33:52,213 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.236.147.79:5001
+2026-05-11 14:33:52,214 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-11 14:34:43,895 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-11 14:34:43,895 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-11 14:34:43,895 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-11 14:34:46,059 - db - INFO - Customer DB connection established
+2026-05-11 14:34:46,062 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-11 14:34:46,071 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.236.147.79:5001
+2026-05-11 14:34:46,071 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-11 14:35:06,375 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-11 14:35:06,376 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-11 14:35:06,376 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-11 14:35:08,455 - db - INFO - Customer DB connection established
+2026-05-11 14:35:08,457 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-11 14:35:08,465 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.236.147.79:5001
+2026-05-11 14:35:08,465 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-11 14:49:46,261 - mysql.connector - INFO - package: mysql.connector.plugins
+2026-05-11 14:49:46,262 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2026-05-11 14:49:46,262 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-05-11 14:49:48,374 - db - INFO - Customer DB connection established
+2026-05-11 14:49:48,376 - __main__ - INFO - Starting customer_service on port 5001 (debug=False)
+2026-05-11 14:49:48,384 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.236.147.79:5001
+2026-05-11 14:49:48,384 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-11 14:49:54,796 - werkzeug - INFO - 127.0.0.1 - - [11/May/2026 14:49:54] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-11 14:49:54,814 - werkzeug - INFO - 127.0.0.1 - - [11/May/2026 14:49:54] "[36mGET /static/css/main.e6c13ad2.css HTTP/1.1[0m" 304 -
+2026-05-11 14:49:54,906 - werkzeug - INFO - 127.0.0.1 - - [11/May/2026 14:49:54] "[36mGET /static/js/main.3f553aa2.js HTTP/1.1[0m" 304 -
+2026-05-11 14:49:54,948 - werkzeug - INFO - 127.0.0.1 - - [11/May/2026 14:49:54] "[36mGET /manifest.json HTTP/1.1[0m" 304 -
+2026-05-11 14:49:55,060 - werkzeug - INFO - 127.0.0.1 - - [11/May/2026 14:49:55] "[36mGET /logo192.png HTTP/1.1[0m" 304 -

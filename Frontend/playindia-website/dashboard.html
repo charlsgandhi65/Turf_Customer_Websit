@@ -281,7 +281,7 @@
         // Fetch dashboard stats
         async function loadDashboardStats() {
             try {
-                const response = await fetch('http://localhost:5000/dashboard-stats');
+                const response = await fetch('/dashboard-stats');
                 const data = await response.json();
                 
                 // Format as Indian currency
